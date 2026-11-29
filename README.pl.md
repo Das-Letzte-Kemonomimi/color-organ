@@ -181,7 +181,7 @@ Zainstaluj następujące biblioteki przez Menedżera Bibliotek w Arduino IDE:
 
 | Zakres prac | Autor | Link |
 | --- | --- | --- |
-| **Kod / Oprogramowanie** | w0jAk | [github.com/w0jAk/AudioLevelMeter](https://github.com/w0jAk/AudioLevelMeter/tree/main) |
+| **Kod / Oprogramowanie i lutowanie** | w0jAk | [github.com/w0jAk/AudioLevelMeter](https://github.com/w0jAk/AudioLevelMeter/tree/main) |
 | **Płytka PCB i schematy elektroniczne** | Michał (`MichalPorazko`) | [github.com/MichalPorazko](https://github.com/MichalPorazko) |
 | **Dokumentacja i obudowa 3D** | Das-Letzte-Kemonomimi | [github.com/Das-Letzte-Kemonomimi](https://github.com/Das-Letzte-Kemonomimi) |
 
