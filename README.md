@@ -1,13 +1,19 @@
-**Language:** **English** | [Polski](README.pl.md)
+<div align="center">
+  <p>
+    <strong>🇬🇧 English</strong> &nbsp;|&nbsp; <a href="README.pl.md">🇵🇱 Polski</a>
+  </p>
+  <img src="hardware/enclosure/images/enclosure-front.png" alt="Color Organ Assembled Enclosure" width="210" />
+  <h1>Color Organ (8×8 LED Matrix) 🎵🌈</h1>
+  <p><strong>A compact, real-time ESP32 audio spectrum visualizer featuring a DFRobot MSM261 I²S MEMS microphone, 128-point FFT processing, an 8×8 WS2812B NeoPixel RGB matrix, a custom single-sided PCB, and a 3D-printed PLA enclosure.</strong></p>
 
-# Color Organ — 8×8 LED Matrix Audio Spectrum Visualizer
-
-A compact, real-time audio spectrum visualizer (color organ) built around an **ESP32** microcontroller, a **DFRobot MSM261** digital I²S MEMS microphone, and an **8×8 WS2812B NeoPixel RGB LED matrix**, housed in a custom 3D-printed PLA enclosure with a dedicated single-sided PCB.
-
-<p align="center">
-  <img src="hardware/enclosure/images/enclosure-front.png" alt="Color Organ Assembled Enclosure Front View" width="48%">
-  <img src="hardware/enclosure/images/enclosure-exploded.png" alt="Color Organ Enclosure Exploded View" width="48%">
-</p>
+  <p>
+    <a href="#hardware--pin-configuration"><img src="https://img.shields.io/badge/MCU-ESP32--WROOM--32-f43f5e.svg?style=for-the-badge" alt="MCU ESP32" /></a>
+    <a href="#how-it-works"><img src="https://img.shields.io/badge/DSP-128--pt_FFT_%7C_4_kHz-a855f7.svg?style=for-the-badge" alt="DSP 128-pt FFT" /></a>
+    <a href="#hardware--pin-configuration"><img src="https://img.shields.io/badge/display-8x8_WS2812B_NeoPixel-06b6d4.svg?style=for-the-badge" alt="8x8 NeoPixel" /></a>
+    <a href="#hardware--pin-configuration"><img src="https://img.shields.io/badge/audio-DFRobot_MSM261_I2S-fb923c.svg?style=for-the-badge" alt="I2S MEMS Mic" /></a>
+    <a href="docs/Documentation_IEO-1.pdf"><img src="https://img.shields.io/badge/course-Smart_Electronics_IEO--1-3b82f6.svg?style=for-the-badge" alt="Smart Electronics IEO-1" /></a>
+  </p>
+</div>
 
 ---
 
@@ -135,8 +141,9 @@ The enclosure is designed for **3D printing in PLA** and consists of three parts
 5. Fasten the LED grid faceplate (`led_matrix_cover.stl`) and enclosure lid (`enclosure_lid.stl`) with M3×12 mm screws.
 
 <p align="center">
-  <img src="hardware/enclosure/images/enclosure-onoff.png" alt="Enclosure Bottom Lid with ON/OFF Switch Cutout" width="48%">
-  <img src="hardware/enclosure/images/enclosure-interior.png" alt="Enclosure Interior Compartments and PCB Rails" width="48%">
+  <img src="hardware/enclosure/images/enclosure-exploded.png" alt="Color Organ Enclosure Exploded View" width="32%">
+  <img src="hardware/enclosure/images/enclosure-onoff.png" alt="Enclosure Bottom Lid with ON/OFF Switch Cutout" width="32%">
+  <img src="hardware/enclosure/images/enclosure-interior.png" alt="Enclosure Interior Compartments and PCB Rails" width="32%">
 </p>
 
 ---

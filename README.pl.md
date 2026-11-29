@@ -1,13 +1,19 @@
-**Język:** [English](README.md) | **Polski**
+<div align="center">
+  <p>
+    <a href="README.md">🇬🇧 English</a> &nbsp;|&nbsp; <strong>🇵🇱 Polski</strong>
+  </p>
+  <img src="hardware/enclosure/images/enclosure-front.png" alt="Złożona obudowa kolorofonu" width="210" />
+  <h1>Kolorofon (Matryca LED 8×8) 🎵🌈</h1>
+  <p><strong>Kompaktowy wizualizator spektrum audio w czasie rzeczywistym na ESP32 z mikrofonem cyfrowym I²S MEMS DFRobot MSM261, analizą 128-punktową FFT, matrycą 8×8 RGB WS2812B, własną jednostronną płytką PCB i obudową z druku 3D (PLA).</strong></p>
 
-# Kolorofon — Wizualizator Spektrum Audio na Matrycy LED 8×8
-
-Kompaktowy kolorofon (wizualizator spektrum częstotliwościowego dźwięku w czasie rzeczywistym) oparty na mikrokontrolerze **ESP32**, cyfrowym mikrofonie I²S MEMS **DFRobot MSM261** oraz matrycy **8×8 LED RGB WS2812B (NeoPixel)**, umieszczony w dedykowanej obudowie z druku 3D (PLA) z własną jednostronną płytką PCB.
-
-<p align="center">
-  <img src="hardware/enclosure/images/enclosure-front.png" alt="Złożona obudowa kolorofonu — widok z przodu" width="48%">
-  <img src="hardware/enclosure/images/enclosure-exploded.png" alt="Obudowa kolorofonu — widok rozstrzelony" width="48%">
-</p>
+  <p>
+    <a href="#sprzęt-i-konfiguracja-pinów"><img src="https://img.shields.io/badge/MCU-ESP32--WROOM--32-f43f5e.svg?style=for-the-badge" alt="MCU ESP32" /></a>
+    <a href="#zasada-działania"><img src="https://img.shields.io/badge/DSP-128--pkt_FFT_%7C_4_kHz-a855f7.svg?style=for-the-badge" alt="DSP 128-pkt FFT" /></a>
+    <a href="#sprzęt-i-konfiguracja-pinów"><img src="https://img.shields.io/badge/wyświetlacz-8x8_WS2812B_NeoPixel-06b6d4.svg?style=for-the-badge" alt="8x8 NeoPixel" /></a>
+    <a href="#sprzęt-i-konfiguracja-pinów"><img src="https://img.shields.io/badge/audio-DFRobot_MSM261_I2S-fb923c.svg?style=for-the-badge" alt="Mikrofon I2S MEMS" /></a>
+    <a href="docs/Dokumentacja%20IEO-1.pdf"><img src="https://img.shields.io/badge/przedmiot-Inteligentna_Elektronika_IEO--1-3b82f6.svg?style=for-the-badge" alt="Inteligentna Elektronika IEO-1" /></a>
+  </p>
+</div>
 
 ---
 
@@ -135,8 +141,9 @@ Obudowa została zaprojektowana do **druku 3D z materiału PLA** i składa się 
 5. Przykręcić przednią maskownicę LED (`led_matrix_cover.stl`) oraz pokrywę obudowy (`enclosure_lid.stl`) śrubami M3×12 mm.
 
 <p align="center">
-  <img src="hardware/enclosure/images/enclosure-onoff.png" alt="Pokrywa obudowy z wycięciem ON/OFF" width="48%">
-  <img src="hardware/enclosure/images/enclosure-interior.png" alt="Wnętrze korpusu z przegrodami i prowadnicami PCB" width="48%">
+  <img src="hardware/enclosure/images/enclosure-exploded.png" alt="Obudowa kolorofonu — widok rozstrzelony" width="32%">
+  <img src="hardware/enclosure/images/enclosure-onoff.png" alt="Pokrywa obudowy z wycięciem ON/OFF" width="32%">
+  <img src="hardware/enclosure/images/enclosure-interior.png" alt="Wnętrze korpusu z przegrodami i prowadnicami PCB" width="32%">
 </p>
 
 ---
