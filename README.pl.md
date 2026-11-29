@@ -98,7 +98,7 @@ Kompaktowy kolorofon (wizualizator spektrum częstotliwościowego dźwięku w cz
 
 ## Płytka PCB i schematy
 
-Elektronika została zmontowana na jednostronnej płytce PCB (ścieżki prowadzone na warstwie dolnej, min. szerokość i odstęp ścieżek 0.4 mm, ścieżki masy min. 0.8 mm) zaprojektowanej w programie **Eagle** przez Michała. Montaż łączy elementy przewlekane (THT) oraz rezystory SMD 0805.
+Elektronika została zmontowana na jednostronnej płytce PCB (ścieżki prowadzone na warstwie dolnej, min. szerokość i odstęp ścieżek 0.4 mm, ścieżki masy min. 0.8 mm) zaprojektowanej w programie **Eagle** przez [MichalPorazko](https://github.com/MichalPorazko). Montaż łączy elementy przewlekane (THT) oraz rezystory SMD 0805.
 
 Wszystkie pliki źródłowe PCB, eksporty 3D i schematy znajdują się w folderze [`hardware/pcb/`](hardware/pcb/):
 
@@ -174,5 +174,5 @@ Zainstaluj następujące biblioteki przez Menedżera Bibliotek w Arduino IDE:
 | Zakres prac | Autor | Link |
 | --- | --- | --- |
 | **Kod / Oprogramowanie** | w0jAk | [github.com/w0jAk/AudioLevelMeter](https://github.com/w0jAk/AudioLevelMeter/tree/main) |
-| **Płytka PCB i schematy elektroniczne** | Michał | *Link do GitHuba zostanie dodany wkrótce* |
+| **Płytka PCB i schematy elektroniczne** | Michał (`MichalPorazko`) | [github.com/MichalPorazko](https://github.com/MichalPorazko) |
 | **Dokumentacja i obudowa 3D** | Das-Letzte-Kemonomimi | [github.com/Das-Letzte-Kemonomimi](https://github.com/Das-Letzte-Kemonomimi) |

@@ -98,7 +98,7 @@ A compact, real-time audio spectrum visualizer (color organ) built around an **E
 
 ## PCB & Schematics
 
-The electronics are built on a single-sided PCB (all traces routed on the bottom layer, minimum 0.4 mm trace/clearance, minimum 0.8 mm ground traces) designed in **Eagle** by Michał. It uses through-hole (THT) components alongside 0805 SMD resistors.
+The electronics are built on a single-sided PCB (all traces routed on the bottom layer, minimum 0.4 mm trace/clearance, minimum 0.8 mm ground traces) designed in **Eagle** by [MichalPorazko](https://github.com/MichalPorazko). It uses through-hole (THT) components alongside 0805 SMD resistors.
 
 All PCB source files, 3D exports, and schematic images are in [`hardware/pcb/`](hardware/pcb/):
 
@@ -174,5 +174,5 @@ Install the following libraries via the Arduino IDE Library Manager:
 | Role | Author | Link |
 | --- | --- | --- |
 | **Firmware / Software** | w0jAk | [github.com/w0jAk/AudioLevelMeter](https://github.com/w0jAk/AudioLevelMeter/tree/main) |
-| **PCB & Electronics Schematics** | Michał | *GitHub link to be added* |
+| **PCB & Electronics Schematics** | Michał (`MichalPorazko`) | [github.com/MichalPorazko](https://github.com/MichalPorazko) |
 | **Documentation & 3D Enclosure** | Das-Letzte-Kemonomimi | [github.com/Das-Letzte-Kemonomimi](https://github.com/Das-Letzte-Kemonomimi) |
