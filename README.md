@@ -164,7 +164,8 @@ Install the following libraries via the Arduino IDE Library Manager:
 
 ## Documentation
 
-- Full project report (in Polish): [`docs/Dokumentacja IEO-1.pdf`](docs/Dokumentacja%20IEO-1.pdf)
+- Full project report (English): [`docs/Documentation_IEO-1.pdf`](docs/Documentation_IEO-1.pdf)
+- Full project report (Polish): [`docs/Dokumentacja IEO-1.pdf`](docs/Dokumentacja%20IEO-1.pdf)
 - Developed for the *Intelligent Electronics — Open Laboratory* (*Inteligentna elektronika — laboratorium otwarte*) course.
 
 ---

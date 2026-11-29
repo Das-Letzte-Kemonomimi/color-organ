@@ -164,7 +164,8 @@ Zainstaluj następujące biblioteki przez Menedżera Bibliotek w Arduino IDE:
 
 ## Dokumentacja
 
-- Pełna dokumentacja projektowa w języku polskim: [`docs/Dokumentacja IEO-1.pdf`](docs/Dokumentacja%20IEO-1.pdf)
+- Pełna dokumentacja projektowa (język angielski): [`docs/Documentation_IEO-1.pdf`](docs/Documentation_IEO-1.pdf)
+- Pełna dokumentacja projektowa (język polski): [`docs/Dokumentacja IEO-1.pdf`](docs/Dokumentacja%20IEO-1.pdf)
 - Projekt zrealizowany w ramach przedmiotu *Inteligentna elektronika — laboratorium otwarte*.
 
 ---
