@@ -176,3 +176,5 @@ Install the following libraries via the Arduino IDE Library Manager:
 | **Firmware / Software** | w0jAk | [github.com/w0jAk/AudioLevelMeter](https://github.com/w0jAk/AudioLevelMeter/tree/main) |
 | **PCB & Electronics Schematics** | Michał (`MichalPorazko`) | [github.com/MichalPorazko](https://github.com/MichalPorazko) |
 | **Documentation & 3D Enclosure** | Das-Letzte-Kemonomimi | [github.com/Das-Letzte-Kemonomimi](https://github.com/Das-Letzte-Kemonomimi) |
+
+See also [CONTRIBUTORS.md](CONTRIBUTORS.md).
