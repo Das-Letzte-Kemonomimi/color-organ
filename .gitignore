@@ -1,0 +1,19 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# Arduino / PlatformIO build artifacts
+*.elf
+*.bin
+*.hex
+build/
+.pio/
+
+# Eagle / CAD backup & temp files
+*.b#*
+*.s#*
+*.l#*
+*.bak
